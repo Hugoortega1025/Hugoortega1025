@@ -1,4 +1,4 @@
-# Hugo Ortega-Morales | [LinkedIn](https://www.linkedin.com/in/hugo-ortega-morales/) | [Portfolio](https://hugo-ortega-portfolio.plumalder1028.chatgpt.site/))
+# Hugo Ortega-Morales | [LinkedIn](https://www.linkedin.com/in/hugo-ortega-morales/) | [Portfolio](https://hugo-ortega-portfolio.plumalder1028.chatgpt.site/)
 ### Data Science & Analytics | Python · SQL · Statistics · Machine Learning · Tableau
 
 ---
